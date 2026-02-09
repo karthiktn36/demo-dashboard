@@ -161,7 +161,7 @@ while ($row = $res->fetch_assoc()) {
 
 <header class="dashboard-header">
     <div class="header-top">
-        <h1><i class="fas fa-tachometer-alt"></i> GKM Ladders Admin</h1>
+        <h1><i class="fas fa-tachometer-alt"></i>Dashboard Admin</h1>
         <a href="logout.php" class="logout-btn">Logout</a>
     </div>
 
