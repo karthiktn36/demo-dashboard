@@ -115,7 +115,7 @@ while ($row = $res->fetch_assoc()) {
 <html>
 <head>
 <meta charset="utf-8">
-<title>GKM Ladders - Admin Dashboard</title>
+<title>Admin Dashboard</title>
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
@@ -147,7 +147,7 @@ while ($row = $res->fetch_assoc()) {
 
 <header class="dashboard-header">
     <div class="header-top">
-        <h1><i class="fas fa-tachometer-alt"></i> GKM Ladders Admin</h1>
+        <h1><i class="fas fa-tachometer-alt"></i>Admin</h1>
         <a href="logout.php" class="logout-btn">Logout</a>
     </div>
 
