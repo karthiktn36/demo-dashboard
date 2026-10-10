@@ -109,9 +109,7 @@ body{
 <body>
 
 <div class="login-box">
-    <div class="logo-box">
-        <img src="https://www.gkmladders.com/assets/images/logo/gkm-ladder-quality.svg" alt="GKM Ladders">
-    </div>
+    
 
     <h3>Admin Login</h3>
 

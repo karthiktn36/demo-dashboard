@@ -5,11 +5,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/css/bootstrap-grid.css" integrity="sha512-nIykAn2cWE7iACgVi+thu4am6DGj+0WNXEa8o40WXBOnovP6WuBrIvrjwfxsqMjddjRbgyQqaRt92uQLV60VYw==" crossorigin="anonymous" referrerpolicy="no-referrer">
+
 <style>
     /* ===== COMMON FORM WRAPPER ===== */
-.form-wrap {
-    max-width: 1100px;
-    margin: 40px auto;
+.form-wrap form {
     padding: 25px;
     border: 1px solid #e5e5e5;
     background: #ffffff;
@@ -23,18 +23,7 @@
     font-weight: 600;
 }
 
-/* ===== FORM ROW FIX ===== */
-.form-wrap .row {
-    margin-left: -10px;
-    margin-right: -10px;
-}
 
-.form-wrap .col-md-6,
-.form-wrap .col-md-12 {
-    padding-left: 10px;
-    padding-right: 10px;
-    margin-bottom: 15px;
-}
 
 /* ===== INPUTS ===== */
 .form-wrap input[type="text"],
@@ -90,12 +79,23 @@
     }
 }
 
+.formsecmain{
+  padding:5rem 0;
+  position: relative;
+}
+.formsrown{
+  gap:20px 0;
+}
 </style>
 
 
 </head>
 <body>
-    <div class="form-wrap" id="form-home">
+
+<section class="formsecmain">
+<div class="container">
+<div class="row formsrown">
+<div class="form-wrap col-md-6" id="form-home">
 <form id="contact-form" action="mail-function-ladder.php" method="post" autocomplete="off" novalidate>
 
 <input name="firstname" type="text" id="firstname" class="hide-robot">
@@ -154,7 +154,7 @@
 </div>
 </form>
 </div>
-<div class="form-wrap" id="form-product">
+<div class="form-wrap col-md-6" id="form-product">
 <form id="contact-form" action="mail-function-ladder.php" method="post" autocomplete="off" novalidate>
 
 <input name="firstname" type="text" id="firstname" class="hide-robot">
@@ -211,7 +211,7 @@
 </div>
 </form>
 </div>
-<div class="form-wrap" id="form-contact">
+<div class="form-wrap col-md-6" id="form-contact">
 <form action="mail-function-ladder.php" method="post" id="contact-form" autocomplete="off" novalidate>
 
 <input name="firstname" type="text" id="firstname" class="hide-robot">
@@ -238,11 +238,13 @@
     <textarea name="messagevw" class="info-getin" placeholder="Message" required></textarea>
   </div>
 
-  <button class="contac-btnin" name="contact-submit">Send Message</button>
+  <div class="text-center"><button class="contac-btnin" name="contact-submit">Send Message</button>
+</div>
+  
 </div>
 </form>
 </div>
-<div class="form-wrap" id="form-get">
+<div class="form-wrap col-md-6" id="form-get">
 <form action="mail-function-ladder.php" method="post" id="contact-form" autocomplete="off" novalidate>
 
 <input name="firstname" type="text" id="firstname" class="hide-robot">
@@ -269,11 +271,11 @@
     <textarea name="messagevw" class="info-getin" placeholder="Message" required></textarea>
   </div>
 
-  <button class="contac-btnin" name="get-btn">Send Message</button>
+  <div class="text-center"><button class="contac-btnin" name="get-btn">Send Message</button></div>
 </div>
 </form>
 </div>
-<div class="form-wrap" id="form-popup">
+<div class="form-wrap col-md-6" id="form-popup">
 <form id="contact-form-2" action="mail-function-ladder.php" method="post" autocomplete="off" novalidate>
 
 <input name="firstname" type="text" id="firstname" class="hide-robot">
@@ -287,10 +289,10 @@
 <input type="hidden" name="overltamil" value="erode">
 <textarea name="messagevw" class="form-control" placeholder="Remarks" required></textarea>
 
-<button type="submit" name="popup-btn">Submit</button>
+<div class="text-center"><button type="submit" name="popup-btn">Submit</button></div>
 </form>
 </div>
-<div class="form-wrap" id="form-location">
+<div class="form-wrap col-md-6" id="form-location">
 <form id="contact-form" action="mail-function-ladder.php" method="post" autocomplete="off" novalidate>
 
 <input name="firstname" type="text" id="firstname" class="hide-robot">
@@ -339,6 +341,10 @@
 </div>
 </form>
 </div>
+</div>
+</div>
+</section>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/js/bootstrap.min.js" integrity="sha512-nKXmKvJyiGQy343jatQlzDprflyB5c+tKCzGP3Uq67v+lmzfnZUi/ZT+fc6ITZfSC5HhaBKUIvr/nTLCV+7F+Q==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 
 </body>
 </html>
